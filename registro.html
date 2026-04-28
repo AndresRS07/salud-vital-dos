@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de Paciente — Salud Vital</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Salud<span>Vital</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="doctores.html">Doctores</a></li>
+      <li><a href="multimedia.html">Multimedia</a></li>
+      <li><a href="registro.html" class="active">Registro</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" style="padding: 4rem 2rem 3rem;">
+  <div class="hero-tag">Primer paso</div>
+  <h1>Registro de Paciente</h1>
+  <p>Completa tu información para agendar tu cita. El proceso toma menos de 3 minutos.</p>
+</section>
+
+<div class="section" style="padding-top: 3rem;">
+  <div class="form-section">
+    <h2 class="form-title">Datos del Paciente</h2>
+    <p class="form-subtitle">Todos los campos marcados con * son obligatorios.</p>
+
+    <form id="registroForm" novalidate>
+
+      <!-- Datos personales -->
+      <div style="margin-bottom:1rem;">
+        <strong style="color:var(--verde-oscuro); font-size:0.85rem; text-transform:uppercase; letter-spacing:1px;">Datos Personales</strong>
+        <hr style="border:1px solid var(--gris-suave); margin-top:0.5rem;">
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nombre">Nombre(s) *</label>
+          <input type="text" id="nombre" placeholder="Ej. María Elena" />
+          <span class="error-msg" id="err-nombre">Por favor ingresa tu nombre.</span>
+        </div>
+        <div class="form-group">
+          <label for="apellidos">Apellidos *</label>
+          <input type="text" id="apellidos" placeholder="Ej. García López" />
+          <span class="error-msg" id="err-apellidos">Por favor ingresa tus apellidos.</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Correo electrónico *</label>
+          <input type="email" id="email" placeholder="correo@ejemplo.com" />
+          <span class="error-msg" id="err-email">Ingresa un correo válido.</span>
+        </div>
+        <div class="form-group">
+          <label for="telefono">Teléfono *</label>
+          <input type="tel" id="telefono" placeholder="55 1234 5678" maxlength="10" />
+          <span class="error-msg" id="err-telefono">Ingresa un teléfono de 10 dígitos.</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nacimiento">Fecha de nacimiento *</label>
+          <input type="date" id="nacimiento" />
+          <span class="error-msg" id="err-nacimiento">Selecciona tu fecha de nacimiento.</span>
+        </div>
+        <div class="form-group">
+          <label for="sexo">Sexo biológico *</label>
+          <select id="sexo">
+            <option value="">— Selecciona —</option>
+            <option value="F">Femenino</option>
+            <option value="M">Masculino</option>
+            <option value="O">Prefiero no decir</option>
+          </select>
+          <span class="error-msg" id="err-sexo">Selecciona una opción.</span>
+        </div>
+      </div>
+
+      <!-- Cita -->
+      <div style="margin-bottom:1rem; margin-top:0.5rem;">
+        <strong style="color:var(--verde-oscuro); font-size:0.85rem; text-transform:uppercase; letter-spacing:1px;">Datos de la Cita</strong>
+        <hr style="border:1px solid var(--gris-suave); margin-top:0.5rem;">
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="especialidad">Especialidad *</label>
+          <select id="especialidad">
+            <option value="">— Selecciona —</option>
+            <option>Medicina General</option>
+            <option>Cardiología</option>
+            <option>Neurología</option>
+            <option>Ortopedia</option>
+            <option>Oftalmología</option>
+            <option>Psicología</option>
+            <option>Odontología</option>
+            <option>Ginecología</option>
+          </select>
+          <span class="error-msg" id="err-especialidad">Selecciona una especialidad.</span>
+        </div>
+        <div class="form-group">
+          <label for="fecha-cita">Fecha de cita deseada *</label>
+          <input type="date" id="fecha-cita" />
+          <span class="error-msg" id="err-fecha">Selecciona una fecha.</span>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="motivo">Motivo de consulta *</label>
+        <textarea id="motivo" placeholder="Describe brevemente los síntomas o motivo de la visita..."></textarea>
+        <span class="error-msg" id="err-motivo">Por favor describe el motivo de tu consulta (mínimo 10 caracteres).</span>
+      </div>
+
+      <!-- Seguro -->
+      <div style="margin-bottom:1rem;">
+        <strong style="color:var(--verde-oscuro); font-size:0.85rem; text-transform:uppercase; letter-spacing:1px;">Información Adicional</strong>
+        <hr style="border:1px solid var(--gris-suave); margin-top:0.5rem;">
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="seguro">Seguro médico</label>
+          <select id="seguro">
+            <option value="">Sin seguro / Particular</option>
+            <option>IMSS</option>
+            <option>ISSSTE</option>
+            <option>GNP Seguros</option>
+            <option>AXA Salud</option>
+            <option>Metlife</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="como">¿Cómo nos conociste?</label>
+          <select id="como">
+            <option value="">— Selecciona —</option>
+            <option>Google</option>
+            <option>Redes sociales</option>
+            <option>Recomendación</option>
+            <option>Anuncio</option>
+            <option>Otro</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group" style="flex-direction:row; align-items:flex-start; gap:0.7rem;">
+        <input type="checkbox" id="terminos" style="width:auto; margin-top:4px;" />
+        <label for="terminos" style="font-weight:400; cursor:pointer;">
+          Acepto el <a href="#" style="color:var(--verde-medio);">Aviso de Privacidad</a> y los
+          <a href="#" style="color:var(--verde-medio);">Términos y Condiciones</a> de Salud Vital. *
+        </label>
+      </div>
+      <span class="error-msg" id="err-terminos">Debes aceptar los términos para continuar.</span>
+
+      <button type="submit" class="btn-submit">Enviar Registro y Solicitar Cita</button>
+
+      <div class="success-msg" id="success">
+        ✅ ¡Registro exitoso! Te hemos enviado un correo de confirmación. Nuestro equipo se pondrá en contacto contigo en menos de 24 horas.
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 <strong>SaludVital</strong> — Todos los derechos reservados. Calle Salud 42, Col. Centro, CDMX.</p>
+</footer>
+
+<script>
+  const form = document.getElementById('registroForm');
+
+  function showError(id, show) {
+    const el = document.getElementById('err-' + id);
+    if (el) { el.classList.toggle('show', show); }
+    const input = document.getElementById(id);
+    if (input) { input.classList.toggle('error', show); }
+  }
+
+  function clearErrors() {
+    document.querySelectorAll('.error-msg').forEach(e => e.classList.remove('show'));
+    document.querySelectorAll('input, select, textarea').forEach(e => e.classList.remove('error'));
+  }
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    clearErrors();
+    let valid = true;
+
+    const nombre = document.getElementById('nombre').value.trim();
+    if (!nombre) { showError('nombre', true); valid = false; }
+
+    const apellidos = document.getElementById('apellidos').value.trim();
+    if (!apellidos) { showError('apellidos', true); valid = false; }
+
+    const email = document.getElementById('email').value.trim();
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) { showError('email', true); valid = false; }
+
+    const tel = document.getElementById('telefono').value.trim();
+    if (!/^\d{10}$/.test(tel)) { showError('telefono', true); valid = false; }
+
+    const nac = document.getElementById('nacimiento').value;
+    if (!nac) { showError('nacimiento', true); valid = false; }
+
+    const sexo = document.getElementById('sexo').value;
+    if (!sexo) { showError('sexo', true); valid = false; }
+
+    const esp = document.getElementById('especialidad').value;
+    if (!esp) { showError('especialidad', true); valid = false; }
+
+    const fecha = document.getElementById('fecha-cita').value;
+    if (!fecha) { showError('fecha', true); valid = false; }
+
+    const motivo = document.getElementById('motivo').value.trim();
+    if (motivo.length < 10) { showError('motivo', true); valid = false; }
+
+    const terminos = document.getElementById('terminos').checked;
+    if (!terminos) { showError('terminos', true); valid = false; }
+
+    if (valid) {
+      document.getElementById('success').classList.add('show');
+      form.querySelectorAll('input, select, textarea, button').forEach(el => el.disabled = true);
+      form.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+
+  // Validación en tiempo real
+  document.getElementById('telefono').addEventListener('input', function() {
+    this.value = this.value.replace(/\D/g, '').slice(0, 10);
+  });
+
+  // Fecha mínima = hoy
+  const hoy = new Date().toISOString().split('T')[0];
+  document.getElementById('fecha-cita').min = hoy;
+</script>
+</body>
+</html>

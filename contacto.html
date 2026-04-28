@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — Salud Vital</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .info-block {
+      display: flex;
+      gap: 1.2rem;
+      margin-bottom: 2rem;
+      align-items: flex-start;
+    }
+
+    .info-icon {
+      width: 48px; height: 48px;
+      background: var(--verde-claro);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .info-block h4 {
+      font-weight: 600;
+      color: var(--verde-oscuro);
+      margin-bottom: 0.2rem;
+    }
+
+    .info-block p { color: var(--gris-texto); font-size: 0.95rem; }
+
+    @media (max-width: 700px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Salud<span>Vital</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="doctores.html">Doctores</a></li>
+      <li><a href="multimedia.html">Multimedia</a></li>
+      <li><a href="registro.html">Registro</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" style="padding: 4rem 2rem 3rem;">
+  <div class="hero-tag">Estamos para ayudarte</div>
+  <h1>Contáctanos</h1>
+  <p>Respuesta en menos de 24 horas hábiles. También puedes llamarnos directamente.</p>
+</section>
+
+<div class="section" style="padding-top:3rem;">
+  <div class="contact-grid">
+
+    <!-- INFO CONTACTO -->
+    <div>
+      <h2 class="section-title">Información de Contacto</h2>
+      <p class="section-sub" style="margin-bottom:2rem;">Elige el canal que prefieras para comunicarte con nosotros.</p>
+
+      <div class="info-block">
+        <div class="info-icon">📍</div>
+        <div>
+          <h4>Dirección</h4>
+          <p>Calle Salud 42, Col. Centro<br>Ciudad de México, CP 06000</p>
+        </div>
+      </div>
+
+      <div class="info-block">
+        <div class="info-icon">📞</div>
+        <div>
+          <h4>Teléfono</h4>
+          <p>55 1234 5678 (Recepción)<br>55 8765 4321 (Urgencias)</p>
+        </div>
+      </div>
+
+      <div class="info-block">
+        <div class="info-icon">📧</div>
+        <div>
+          <h4>Correo electrónico</h4>
+          <p>contacto@saludvital.mx<br>citas@saludvital.mx</p>
+        </div>
+      </div>
+
+      <div class="info-block">
+        <div class="info-icon">⏰</div>
+        <div>
+          <h4>Horario de atención</h4>
+          <p>Lunes a Viernes: 7:00 – 21:00 hrs<br>Sábados: 8:00 – 16:00 hrs<br>Domingos: Urgencias 24 hrs</p>
+        </div>
+      </div>
+
+      <div class="info-block">
+        <div class="info-icon" style="background:var(--acento);">🌐</div>
+        <div>
+          <h4>Redes Sociales</h4>
+          <p>
+            <a href="#" style="color:var(--verde-medio);">@SaludVitalMX</a> en Facebook<br>
+            <a href="#" style="color:var(--verde-medio);">@salud_vital</a> en Instagram
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <div class="form-section" style="padding:2rem;">
+      <h2 class="form-title" style="font-size:1.5rem;">Envíanos un mensaje</h2>
+      <p class="form-subtitle" style="font-size:0.9rem;">Te responderemos a la brevedad posible.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="c-nombre">Nombre completo *</label>
+          <input type="text" id="c-nombre" placeholder="Tu nombre" />
+          <span class="error-msg" id="err-c-nombre">Por favor ingresa tu nombre.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="c-email">Correo electrónico *</label>
+          <input type="email" id="c-email" placeholder="correo@ejemplo.com" />
+          <span class="error-msg" id="err-c-email">Ingresa un correo válido.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="c-asunto">Asunto *</label>
+          <select id="c-asunto">
+            <option value="">— Selecciona —</option>
+            <option>Información sobre servicios</option>
+            <option>Agendar o cancelar cita</option>
+            <option>Resultados de laboratorio</option>
+            <option>Facturación</option>
+            <option>Quejas y sugerencias</option>
+            <option>Otro</option>
+          </select>
+          <span class="error-msg" id="err-c-asunto">Selecciona un asunto.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="c-mensaje">Mensaje *</label>
+          <textarea id="c-mensaje" placeholder="Escribe tu mensaje aquí..."></textarea>
+          <span class="error-msg" id="err-c-mensaje">El mensaje debe tener al menos 15 caracteres.</span>
+        </div>
+
+        <button type="submit" class="btn-submit">Enviar mensaje</button>
+        <div class="success-msg" id="c-success">
+          ✅ ¡Mensaje enviado correctamente! Te contactaremos en menos de 24 horas hábiles.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MAPA -->
+  <div style="margin-top:3rem; border-radius:16px; overflow:hidden; box-shadow:var(--sombra);">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.661185591711!2d-99.13319732394!3d19.432607681876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff35f5bd1563%3A0x6c366f0e2de02ff7!2sBellas%20Artes%2C%20Ciudad%20de%20M%C3%A9xico!5e0!3m2!1ses!2smx!4v1700000000000!5m2!1ses!2smx"
+      width="100%" height="320"
+      style="border:0; display:block;"
+      allowfullscreen="" loading="lazy"
+      title="Mapa Salud Vital">
+    </iframe>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 <strong>SaludVital</strong> — Todos los derechos reservados. Calle Salud 42, Col. Centro, CDMX.</p>
+</footer>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    let valid = true;
+
+    document.querySelectorAll('.error-msg').forEach(el => el.classList.remove('show'));
+    document.querySelectorAll('input, select, textarea').forEach(el => el.classList.remove('error'));
+
+    const nombre = document.getElementById('c-nombre').value.trim();
+    if (!nombre) { document.getElementById('err-c-nombre').classList.add('show'); document.getElementById('c-nombre').classList.add('error'); valid = false; }
+
+    const email = document.getElementById('c-email').value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { document.getElementById('err-c-email').classList.add('show'); document.getElementById('c-email').classList.add('error'); valid = false; }
+
+    const asunto = document.getElementById('c-asunto').value;
+    if (!asunto) { document.getElementById('err-c-asunto').classList.add('show'); document.getElementById('c-asunto').classList.add('error'); valid = false; }
+
+    const msg = document.getElementById('c-mensaje').value.trim();
+    if (msg.length < 15) { document.getElementById('err-c-mensaje').classList.add('show'); document.getElementById('c-mensaje').classList.add('error'); valid = false; }
+
+    if (valid) {
+      document.getElementById('c-success').classList.add('show');
+      this.querySelectorAll('input, select, textarea, button').forEach(el => el.disabled = true);
+    }
+  });
+</script>
+</body>
+</html>

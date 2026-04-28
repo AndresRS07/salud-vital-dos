@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multimedia — Salud Vital</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery-item {
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: var(--verde-oscuro);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      position: relative;
+      box-shadow: var(--sombra);
+      transition: transform 0.25s;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.03);
+    }
+
+    .gallery-item .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(26, 71, 49, 0.85), transparent);
+      display: flex;
+      align-items: flex-end;
+      padding: 1rem;
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+
+    .gallery-item:hover .overlay {
+      opacity: 1;
+    }
+
+    .overlay span {
+      color: var(--crema);
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .gi-1 {
+      background: linear-gradient(135deg, #1a6b3c, #4caf80);
+    }
+
+    .gi-2 {
+      background: linear-gradient(135deg, #0a4d8c, #4ca0f8);
+    }
+
+    .gi-3 {
+      background: linear-gradient(135deg, #7c3aed, #c084fc);
+    }
+
+    .gi-4 {
+      background: linear-gradient(135deg, #be185d, #f472b6);
+    }
+
+    .gi-5 {
+      background: linear-gradient(135deg, #b45309, #fbbf24);
+    }
+
+    .gi-6 {
+      background: linear-gradient(135deg, #0f766e, #5eead4);
+    }
+
+    .audio-player {
+      background: var(--blanco);
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: var(--sombra);
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .audio-icon {
+      width: 64px;
+      height: 64px;
+      background: var(--verde-claro);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      flex-shrink: 0;
+    }
+
+    .audio-info h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--verde-oscuro);
+      margin-bottom: 0.25rem;
+    }
+
+    .audio-info p {
+      color: var(--gris-texto);
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Salud<span>Vital</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="doctores.html">Doctores</a></li>
+        <li><a href="multimedia.html" class="active">Multimedia</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" style="padding: 4rem 2rem 3rem;">
+    <div class="hero-tag">Contenido multimedia</div>
+    <h1>Recursos de Salud</h1>
+    <p>Videos educativos, podcasts de bienestar e imágenes de nuestras instalaciones.</p>
+  </section>
+
+  <!-- GALERÍA DE IMÁGENES -->
+  <div class="section" style="padding-bottom: 2rem;">
+    <h2 class="section-title">Galería de Instalaciones</h2>
+    <p class="section-sub">Conoce nuestros espacios diseñados para tu comodidad y bienestar</p>
+    <div class="gallery">
+      <div class="gallery-item gi-1">
+        <img src="/images/recepcion.png" alt="Recepción principal"
+          style="width:100%; height:100%; object-fit:cover; display:block;">
+        <div class="overlay"><span>Recepción principal</span></div>
+      </div>
+      <div class="gallery-item gi-2">
+        <img src="/images/consultorio.png" alt="Consultorio Medicina General"
+          style="width:100%; height:100%; object-fit:cover; display:block;">
+        <div class="overlay"><span>Consultorio Medicina General</span></div>
+      </div>
+      <div class="gallery-item gi-3">
+        <img src="/images/laboratorio.png" alt="Laboratorio clínico"
+          style="width:100%; height:100%; object-fit:cover; display:block;">
+        <div class="overlay"><span>Laboratorio clínico</span></div>
+      </div>
+      <div class="gallery-item gi-4">
+        <img src="/images/farmacia.png" alt="Farmacia interna"
+          style="width:100%; height:100%; object-fit:cover; display:block;">
+        <div class="overlay"><span>Farmacia interna</span></div>
+      </div>
+      <div class="gallery-item gi-5">
+        <img src="/images/cardiologia.png" alt="Sala de cardiología"
+          style="width:100%; height:100%; object-fit:cover; display:block;">
+        <div class="overlay"><span>Sala de cardiología</span></div>
+      </div>
+      <div class="gallery-item gi-6">
+        <img src="/images/areabienestar.png" alt="Área de bienestar"
+          style="width:100%; height:100%; object-fit:cover; display:block;">
+        <div class="overlay"><span>Área de bienestar</span></div>
+      </div>
+    </div>
+    <p style="color:var(--gris-texto); font-size:0.85rem; margin-top:1rem;">
+      * Las imágenes son representativas. Pasa el cursor sobre cada una para ver más detalles.
+    </p>
+  </div>
+
+  <!-- AUDIO -->
+  <div style="background:var(--blanco); padding:1px 0;">
+    <div class="section" style="padding-top:3rem; padding-bottom:3rem;">
+      <h2 class="section-title">Podcast de Bienestar</h2>
+      <p class="section-sub">Consejos de salud en audio para escuchar cuando quieras</p>
+
+      <div class="audio-player" style="margin-bottom:1.2rem;">
+        <div class="audio-icon">🎙️</div>
+        <div class="audio-info" style="flex:1;">
+          <h3>Hábitos para una vida saludable</h3>
+          <p>Episodio 1 · Dra. Laura Rodríguez · 8 min</p>
+          <!-- Audio de muestra con fuente de dominio público -->
+          <audio controls style="width:100%;">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+        </div>
+      </div>
+
+      <div class="audio-player">
+        <div class="audio-icon" style="background:var(--acento);">🎧</div>
+        <div class="audio-info" style="flex:1;">
+          <h3>Manejo del estrés y salud mental</h3>
+          <p>Episodio 2 · Dra. Ana Torres · 12 min</p>
+          <audio controls style="width:100%;">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIDEO LOCAL + YOUTUBE -->
+  <div class="section" style="padding-top:3rem; padding-bottom:3rem;">
+    <h2 class="section-title">Videos Educativos</h2>
+    <p class="section-sub">Aprende a cuidar tu salud con el apoyo de nuestros especialistas</p>
+
+    <div class="media-grid">
+      <!-- Video HTML5 -->
+      <div class="media-card">
+        <video controls poster="" style="width:100%; height:220px; object-fit:cover; background:#1a4731;">
+          <!-- Video de muestra (BigBuckBunny, dominio público) -->
+          <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            type="video/mp4" />
+          Tu navegador no soporta el elemento de video.
+        </video>
+        <div class="media-card-body">
+          <h3>Bienvenida a Salud Vital</h3>
+          <p>Conoce nuestra misión, instalaciones y el equipo que te atenderá con calidez y profesionalismo.</p>
+        </div>
+      </div>
+
+      <!-- YouTube embed -->
+      <div class="media-card">
+        <iframe src="https://www.youtube.com/embed/d9MyW72ELq0" title="Consejos de salud preventiva"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen style="height:220px;">
+        </iframe>
+        <div class="media-card-body">
+          <h3>Salud Preventiva — OMS</h3>
+          <p>Recomendaciones de la Organización Mundial de la Salud para mantener hábitos saludables en el día a día.
+          </p>
+        </div>
+      </div>
+
+      <!-- Mapa incrustado -->
+      <div class="media-card">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.661185591711!2d-99.13319732394!3d19.432607681876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff35f5bd1563%3A0x6c366f0e2de02ff7!2sBellas%20Artes%2C%20Ciudad%20de%20M%C3%A9xico!5e0!3m2!1ses!2smx!4v1700000000000!5m2!1ses!2smx"
+          title="Ubicación Salud Vital" allowfullscreen="" loading="lazy" style="height:220px;">
+        </iframe>
+        <div class="media-card-body">
+          <h3>Nuestra Ubicación</h3>
+          <p>Calle Salud 42, Col. Centro, CDMX. A 5 min del metro Bellas Artes. Estacionamiento disponible.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 <strong>SaludVital</strong> — Todos los derechos reservados. Calle Salud 42, Col. Centro, CDMX.</p>
+  </footer>
+</body>
+
+</html>

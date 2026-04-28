@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctores — Salud Vital</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .avatar {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: var(--verde-claro);
+      color: var(--blanco);
+      font-size: 1.3rem;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700;
+    }
+    .doc-name { font-weight: 600; color: var(--verde-oscuro); }
+    .doc-sub { font-size: 0.85rem; color: var(--gris-texto); }
+    td { vertical-align: middle; }
+    .td-flex { display: flex; align-items: center; gap: 1rem; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Salud<span>Vital</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="doctores.html" class="active">Doctores</a></li>
+      <li><a href="multimedia.html">Multimedia</a></li>
+      <li><a href="registro.html">Registro</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" style="padding: 4rem 2rem 3rem;">
+  <div class="hero-tag">Nuestro equipo</div>
+  <h1>Conoce a nuestros médicos</h1>
+  <p>Profesionales certificados con años de experiencia al servicio de tu salud.</p>
+</section>
+
+<div class="section">
+  <h2 class="section-title">Directorio Médico</h2>
+  <p class="section-sub">Información de nuestros especialistas y su disponibilidad</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Médico</th>
+          <th>Especialidad</th>
+          <th>Cédula Profesional</th>
+          <th>Experiencia</th>
+          <th>Calificación</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <div class="td-flex">
+              <div class="avatar">LR</div>
+              <div>
+                <div class="doc-name">Dra. Laura Rodríguez</div>
+                <div class="doc-sub">Coordinadora médica</div>
+              </div>
+            </div>
+          </td>
+          <td>Medicina General</td>
+          <td>3847291</td>
+          <td>18 años</td>
+          <td>⭐ 4.9</td>
+          <td><span class="badge badge-green">En clínica</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="td-flex">
+              <div class="avatar" style="background:var(--verde-oscuro);">CM</div>
+              <div>
+                <div class="doc-name">Dr. Carlos Méndez</div>
+                <div class="doc-sub">Cardiólogo senior</div>
+              </div>
+            </div>
+          </td>
+          <td>Cardiología</td>
+          <td>5019384</td>
+          <td>22 años</td>
+          <td>⭐ 4.8</td>
+          <td><span class="badge badge-green">En clínica</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="td-flex">
+              <div class="avatar" style="background:#6b7280;">SG</div>
+              <div>
+                <div class="doc-name">Dra. Sofía González</div>
+                <div class="doc-sub">Neuróloga</div>
+              </div>
+            </div>
+          </td>
+          <td>Neurología</td>
+          <td>6203847</td>
+          <td>14 años</td>
+          <td>⭐ 4.7</td>
+          <td><span class="badge badge-yellow">Fuera de clínica</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="td-flex">
+              <div class="avatar" style="background:#0a4d8c;">JH</div>
+              <div>
+                <div class="doc-name">Dr. Jorge Herrera</div>
+                <div class="doc-sub">Ortopedista</div>
+              </div>
+            </div>
+          </td>
+          <td>Ortopedia</td>
+          <td>7384921</td>
+          <td>11 años</td>
+          <td>⭐ 4.8</td>
+          <td><span class="badge badge-blue">Con paciente</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="td-flex">
+              <div class="avatar" style="background:#b45309;">AT</div>
+              <div>
+                <div class="doc-name">Dra. Ana Torres</div>
+                <div class="doc-sub">Psicóloga clínica</div>
+              </div>
+            </div>
+          </td>
+          <td>Psicología</td>
+          <td>8472938</td>
+          <td>9 años</td>
+          <td>⭐ 5.0</td>
+          <td><span class="badge badge-green">En clínica</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="td-flex">
+              <div class="avatar" style="background:#7c3aed;">MV</div>
+              <div>
+                <div class="doc-name">Dr. Miguel Vargas</div>
+                <div class="doc-sub">Odontólogo</div>
+              </div>
+            </div>
+          </td>
+          <td>Odontología</td>
+          <td>9103847</td>
+          <td>16 años</td>
+          <td>⭐ 4.6</td>
+          <td><span class="badge badge-green">En clínica</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="td-flex">
+              <div class="avatar" style="background:#be185d;">PL</div>
+              <div>
+                <div class="doc-name">Dra. Patricia Luna</div>
+                <div class="doc-sub">Ginecóloga</div>
+              </div>
+            </div>
+          </td>
+          <td>Ginecología</td>
+          <td>1039485</td>
+          <td>20 años</td>
+          <td>⭐ 4.9</td>
+          <td><span class="badge badge-blue">Con paciente</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="margin-top: 3rem; background: var(--blanco); border-radius: 16px; padding: 2rem; box-shadow: var(--sombra); border-left: 5px solid var(--verde-claro);">
+    <h3 style="font-family:'Playfair Display',serif; color:var(--verde-oscuro); margin-bottom:0.5rem;">¿Buscas un especialista en particular?</h3>
+    <p style="color:var(--gris-texto); margin-bottom:1.2rem;">Contáctanos y te ayudamos a encontrar al médico adecuado para tu situación.</p>
+    <a href="contacto.html" class="btn btn-primary">Contáctanos</a>
+    <a href="registro.html" class="btn btn-outline" style="background:transparent; border:2px solid var(--verde-medio); color:var(--verde-oscuro); margin-left:1rem;">Agendar cita</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 <strong>SaludVital</strong> — Todos los derechos reservados. Calle Salud 42, Col. Centro, CDMX.</p>
+</footer>
+</body>
+</html>
